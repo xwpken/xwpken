@@ -1,5 +1,5 @@
 ## Hello, I'm Weipeng 👋
-I'm a member of [Computational Mechanics & Scientific Learning (CMSL)](https://cetxue.people.ust.hk/), working on **differentiable physics** under the guidance of [Prof. Tianju Xue](https://scholar.google.com/citations?user=F2g2u0wAAAAJ). Learn more about me on my [personal website](https://xwpken.github.io).
+I'm a member of the [Computational Mechanics & Scientific Learning (CMSL)](https://cetxue.people.ust.hk/) group, working on **differentiable physics** under the guidance of [Prof. Tianju Xue](https://scholar.google.com/citations?user=F2g2u0wAAAAJ). Learn more about me on my [personal website](https://xwpken.github.io).
 
 I'm always happy to discuss research, open-source scientific software, or potential collaborations. Please feel free to reach out to me via [email](mailto:wxuby@connect.ust.hk).
 
